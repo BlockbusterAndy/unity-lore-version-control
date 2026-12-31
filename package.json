@@ -1,0 +1,29 @@
+{
+  "name": "com.blockbusterandy.lore-version-control",
+  "version": "1.0.0",
+  "displayName": "Lore Version Control",
+  "description": "Commit, push and browse history in a Lore repository without leaving the Unity Editor. Shows changed files with tick boxes, text diffs and past commits. Needs the Lore command-line program. Unofficial: not made or endorsed by Epic Games or Unity.",
+  "unity": "6000.0",
+  "license": "MIT",
+  "documentationUrl": "https://github.com/BlockbusterAndy/unity-lore-version-control#readme",
+  "changelogUrl": "https://github.com/BlockbusterAndy/unity-lore-version-control/blob/main/CHANGELOG.md",
+  "licensesUrl": "https://github.com/BlockbusterAndy/unity-lore-version-control/blob/main/LICENSE.md",
+  "keywords": [
+    "lore",
+    "version control",
+    "vcs",
+    "source control",
+    "editor"
+  ],
+  "author": {
+    "name": "BlockbusterAndy",
+    "url": "https://github.com/BlockbusterAndy"
+  },
+  "dependencies": {
+    "com.unity.nuget.newtonsoft-json": "3.2.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/BlockbusterAndy/unity-lore-version-control.git"
+  }
+}
