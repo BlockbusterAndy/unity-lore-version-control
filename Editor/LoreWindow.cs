@@ -9,7 +9,7 @@ using UnityEditor.UIElements;
 using UnityEngine;
 using UnityEngine.UIElements;
 
-namespace BlockbusterAndy.Lore
+namespace BlockbusterAndy.VersionControl
 {
     /// <summary>What has to survive a script reload: the comment being written and the unticked files.</summary>
     [Serializable]
@@ -71,12 +71,6 @@ namespace BlockbusterAndy.Lore
         {
             titleContent = new GUIContent("Lore", EditorGUIUtility.IconContent("UnityEditor.VersionControl").image);
             minSize = new Vector2(460f, 320f);
-            LoreAssetWatcher.AssetsChanged += QueueRefresh;
-        }
-
-        void OnDisable()
-        {
-            LoreAssetWatcher.AssetsChanged -= QueueRefresh;
         }
 
         void OnFocus()
@@ -192,7 +186,8 @@ namespace BlockbusterAndy.Lore
 
         // ---- reading ----------------------------------------------------------------------------------------------
 
-        void QueueRefresh()
+        /// <summary>Scans again shortly. Safe to call for every change in a burst.</summary>
+        internal void QueueRefresh()
         {
             _refreshLater?.ExecuteLater(RefreshDelayMs); // one scan for a burst of saves
         }

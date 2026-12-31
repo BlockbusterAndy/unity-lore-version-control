@@ -6,9 +6,9 @@ using System.Text;
 using System.Threading.Tasks;
 using UnityEditor;
 
-[assembly: InternalsVisibleTo("BlockbusterAndy.Lore.Editor.Tests")]
+[assembly: InternalsVisibleTo("BlockbusterAndy.VersionControl.Editor.Tests")]
 
-namespace BlockbusterAndy.Lore
+namespace BlockbusterAndy.VersionControl
 {
     /// <summary>What one lore command printed, and whether it worked.</summary>
     internal readonly struct LoreResult

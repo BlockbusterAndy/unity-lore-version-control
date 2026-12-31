@@ -3,7 +3,7 @@ using UnityEditorInternal;
 using UnityEngine;
 using UnityEngine.UIElements;
 
-namespace BlockbusterAndy.Lore
+namespace BlockbusterAndy.VersionControl
 {
     /// <summary>One file in a list: tick box (pending changes only), icon, name, folder, what happened, size.</summary>
     internal sealed class LoreFileRow : VisualElement

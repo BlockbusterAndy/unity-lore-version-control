@@ -7,7 +7,7 @@ using UnityEngine;
 using UnityEngine.UIElements;
 using Object = UnityEngine.Object;
 
-namespace BlockbusterAndy.Lore
+namespace BlockbusterAndy.VersionControl
 {
     /// <summary>The Pending changes tab: a tick list of changed assets, a comment box, and the selected file's diff.</summary>
     internal sealed class LorePendingView : VisualElement

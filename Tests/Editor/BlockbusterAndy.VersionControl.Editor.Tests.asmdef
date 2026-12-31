@@ -1,10 +1,10 @@
 {
-    "name": "BlockbusterAndy.Lore.Editor.Tests",
+    "name": "BlockbusterAndy.VersionControl.Editor.Tests",
     "rootNamespace": "",
     "references": [
         "UnityEngine.TestRunner",
         "UnityEditor.TestRunner",
-        "BlockbusterAndy.Lore.Editor"
+        "BlockbusterAndy.VersionControl.Editor"
     ],
     "includePlatforms": [
         "Editor"

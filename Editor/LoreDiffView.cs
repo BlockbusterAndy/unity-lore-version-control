@@ -3,7 +3,7 @@ using UnityEditor;
 using UnityEngine;
 using UnityEngine.UIElements;
 
-namespace BlockbusterAndy.Lore
+namespace BlockbusterAndy.VersionControl
 {
     /// <summary>Shows a text diff with added and removed lines coloured. Only the visible lines have elements.</summary>
     internal sealed class LoreDiffView : VisualElement

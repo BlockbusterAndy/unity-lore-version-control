@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using System.Linq;
 using UnityEngine.UIElements;
 
-namespace BlockbusterAndy.Lore
+namespace BlockbusterAndy.VersionControl
 {
     /// <summary>The History tab: commits on the left, the picked commit's files and their diffs on the right. In a
     /// narrow window the commits move to the top, so file names have the full width.</summary>

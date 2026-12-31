@@ -1,7 +1,7 @@
 using System;
 using System.Collections.Generic;
 
-namespace BlockbusterAndy.Lore
+namespace BlockbusterAndy.VersionControl
 {
     internal enum LoreChangeKind
     {

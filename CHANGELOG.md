@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.0.2] - 2026-12-31
+
+- Tidied for the Asset Store: no static event, the code is in the `BlockbusterAndy.VersionControl` namespace, and the package states its exact lowest Unity version. Nothing changes in the window.
+
 ## [1.0.1] - 2026-12-31
 
 - File names are no longer cut short in a narrow window. History moves the commits above the files when the window is narrower than 600 pixels, and a narrow file list hides the folder and size.

@@ -1,6 +1,6 @@
 {
-    "name": "BlockbusterAndy.Lore.Editor",
-    "rootNamespace": "BlockbusterAndy.Lore",
+    "name": "BlockbusterAndy.VersionControl.Editor",
+    "rootNamespace": "BlockbusterAndy.VersionControl",
     "references": [],
     "includePlatforms": [
         "Editor"
