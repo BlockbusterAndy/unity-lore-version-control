@@ -8,7 +8,7 @@ This is an unofficial tool. It is not made or endorsed by Epic Games or Unity.
 
 | Pending Changes | History |
 | --- | --- |
-| ![The Pending Changes tab: changed files with tick boxes, a comment box, and the selected file's changes in red and green](Documentation~/images/pending-changes.png) | ![The History tab: a commit on the left, and the files it added on the right](Documentation~/images/history.png) |
+| ![The Pending Changes tab: changed files with tick boxes, a comment box, and the selected file's changes in red and green](Documentation~/images/pending-changes.png) | ![The History tab: past commits at the top, the selected commit's files below, and the changes in one of them](Documentation~/images/history.png) |
 
 ## What you need
 
