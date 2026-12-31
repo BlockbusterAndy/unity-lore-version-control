@@ -5,7 +5,8 @@ using UnityEngine.UIElements;
 
 namespace BlockbusterAndy.Lore
 {
-    /// <summary>The History tab: commits on the left, the picked commit's files and their diffs on the right.</summary>
+    /// <summary>The History tab: commits on the left, the picked commit's files and their diffs on the right. In a
+    /// narrow window the commits move to the top, so file names have the full width.</summary>
     internal sealed class LoreHistoryView : VisualElement
     {
         public event Action<LoreRevision> RevisionSelected;
@@ -13,11 +14,16 @@ namespace BlockbusterAndy.Lore
 
         public readonly LoreDiffView Diff = new LoreDiffView();
 
+        const float StackedBelowWidth = 600f;
+        const float SideBySideWidth = 260f;
+        const float StackedHeight = 120f;
+
         readonly List<LoreRevision> _revisions = new List<LoreRevision>();
         readonly List<LoreChange> _files = new List<LoreChange>();
         readonly ListView _revisionList;
         readonly ListView _fileList;
         readonly Label _message;
+        readonly TwoPaneSplitView _split;
         long _pushedUpTo = long.MaxValue;
 
         public LoreHistoryView()
@@ -40,10 +46,11 @@ namespace BlockbusterAndy.Lore
             details.Add(LorePendingView.Box("lore-pane", _message, _fileList));
             details.Add(Diff);
 
-            var split = new TwoPaneSplitView(0, 260f, TwoPaneSplitViewOrientation.Horizontal) { viewDataKey = "lore-history-split" };
-            split.Add(LorePendingView.Box("lore-pane", _revisionList));
-            split.Add(details);
-            Add(split);
+            _split = new TwoPaneSplitView(0, SideBySideWidth, TwoPaneSplitViewOrientation.Horizontal);
+            _split.Add(LorePendingView.Box("lore-pane", _revisionList));
+            _split.Add(details);
+            Add(_split);
+            RegisterCallback<GeometryChangedEvent>(e => FitWidth(e.newRect.width));
             Diff.ShowMessage("Select a file to see what changed.");
         }
 
@@ -76,6 +83,15 @@ namespace BlockbusterAndy.Lore
             _fileList.ClearSelection();
             _fileList.RefreshItems();
             Diff.ShowMessage("Select a file to see what changed.");
+        }
+
+        void FitWidth(float width)
+        {
+            if (width <= 0f) return; // the other tab is showing
+            var wanted = width < StackedBelowWidth ? TwoPaneSplitViewOrientation.Vertical : TwoPaneSplitViewOrientation.Horizontal;
+            if (_split.orientation == wanted) return;
+            _split.fixedPaneInitialDimension = wanted == TwoPaneSplitViewOrientation.Vertical ? StackedHeight : SideBySideWidth;
+            _split.orientation = wanted;
         }
 
         void OnRevisionSelected()

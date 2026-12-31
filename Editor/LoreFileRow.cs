@@ -11,6 +11,8 @@ namespace BlockbusterAndy.Lore
         static readonly string[] KindClasses =
             { "lore-kind--changed", "lore-kind--added", "lore-kind--deleted", "lore-kind--moved" };
 
+        const float NarrowWidth = 340f;
+
         public readonly Toggle Toggle;
 
         readonly Image _icon = new Image();
@@ -38,6 +40,9 @@ namespace BlockbusterAndy.Lore
             Add(_folder);
             Add(_kind);
             Add(_size);
+
+            // With little room, the name matters more than the folder (also in the tooltip) and the size.
+            RegisterCallback<GeometryChangedEvent>(e => EnableInClassList("lore-row--narrow", e.newRect.width < NarrowWidth));
         }
 
         public void Bind(LoreChange change)

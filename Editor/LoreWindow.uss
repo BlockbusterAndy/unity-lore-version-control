@@ -28,10 +28,14 @@
 
 .lore-row { flex-direction: row; align-items: center; padding: 0 4px; }
 .lore-row__icon { width: 16px; height: 16px; flex-shrink: 0; margin: 0 4px 0 2px; }
-.lore-row__name { flex-shrink: 0; max-width: 60%; overflow: hidden; text-overflow: ellipsis; }
-.lore-row__folder { flex-grow: 1; flex-shrink: 1; flex-basis: 0; margin-left: 6px; overflow: hidden; text-overflow: ellipsis; opacity: 0.55; }
+.lore-row__name { flex-shrink: 1; overflow: hidden; text-overflow: ellipsis; }
+.lore-row__folder { flex-grow: 1; flex-shrink: 1; flex-basis: 0; min-width: 40px; margin-left: 6px; overflow: hidden; text-overflow: ellipsis; opacity: 0.55; }
 .lore-row__kind { width: 60px; flex-shrink: 0; }
 .lore-row__size { width: 64px; flex-shrink: 0; -unity-text-align: middle-right; opacity: 0.7; }
+
+.lore-row--narrow .lore-row__name { flex-grow: 1; }
+.lore-row--narrow .lore-row__folder { display: none; }
+.lore-row--narrow .lore-row__size { display: none; }
 
 .lore-kind--changed { color: rgb(214, 168, 72); }
 .lore-kind--added { color: rgb(106, 176, 98); }

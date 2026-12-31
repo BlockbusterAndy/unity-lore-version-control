@@ -22,12 +22,12 @@ This is an unofficial tool. It is not made or endorsed by Epic Games or Unity.
 2. Click **+**, choose **Install package from git URL…** and paste this:
 
    ```
-   https://github.com/BlockbusterAndy/unity-lore-version-control.git#1.0.0
+   https://github.com/BlockbusterAndy/unity-lore-version-control.git#1.0.1
    ```
 
 3. Open **Tools > Lore Version Control**.
 
-Unity needs [Git](https://git-scm.com) installed to use a link like this. The `#1.0.0` keeps you on that version; to update, install again with a newer number from the [changelog](CHANGELOG.md).
+Unity needs [Git](https://git-scm.com) installed to use a link like this. The `#1.0.1` keeps you on that version; to update, install again with a newer number from the [changelog](CHANGELOG.md).
 
 ## Use
 

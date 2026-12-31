@@ -1,6 +1,6 @@
 {
   "name": "com.blockbusterandy.lore-version-control",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "displayName": "Lore Version Control",
   "description": "Commit, push and browse history in a Lore repository without leaving the Unity Editor. Shows changed files with tick boxes, text diffs and past commits. Needs the Lore command-line program. Unofficial: not made or endorsed by Epic Games or Unity.",
   "unity": "6000.0",

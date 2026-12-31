@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.0.1] - 2026-12-31
+
+- File names are no longer cut short in a narrow window. History moves the commits above the files when the window is narrower than 600 pixels, and a narrow file list hides the folder and size.
+
 ## [1.0.0] - 2026-12-31
 
 First version.
