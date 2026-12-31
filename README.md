@@ -4,6 +4,12 @@ Commit, push and browse history in a [Lore](https://github.com/EpicGames/lore) r
 
 This is an unofficial tool. It is not made or endorsed by Epic Games or Unity.
 
+## Screenshots
+
+| Pending Changes | History |
+| --- | --- |
+| ![The Pending Changes tab: changed files with tick boxes, a comment box, and the selected file's changes in red and green](Documentation~/images/pending-changes.png) | ![The History tab: a commit on the left, and the files it added on the right](Documentation~/images/history.png) |
+
 ## What you need
 
 - Unity 6 (6000.0) or newer. Tested on 6000.6 and 6000.7, on Windows. macOS and Linux should work but haven't been tried.
